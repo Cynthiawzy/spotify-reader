@@ -1,0 +1,8 @@
+venv/
+.venv/
+.env
+__pycache__/
+.cache
+.spotify_token_cache
+.DS_Store
+playlist-migration-bot/
